@@ -1,4 +1,4 @@
-# Block 04: Bricks
+# Bricks Samples
 
 This block demonstrates custom role and rule modeling via `NMolecules.Bricks`.
 It now also contains the Bricks-specific analyzer violations that used to be mixed into the analyzer workbench.

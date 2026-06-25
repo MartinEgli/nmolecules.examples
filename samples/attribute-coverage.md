@@ -119,9 +119,9 @@ Intentional violation coverage now lives in the owning blocks and is tracked sep
 
 | Attribute | Sample |
 |---|---|
-| `BrickRole` | `samples/04-bricks/BricksSample.cs` |
-| `BrickRoleAlias` | `samples/04-bricks/BricksSample.cs` |
-| `BrickRule` | `samples/04-bricks/BricksSample.cs` |
+| `BrickRole` | `samples/bricks/BricksSample.cs` |
+| `BrickRoleAlias` | `samples/bricks/BricksSample.cs` |
+| `BrickRule` | `samples/bricks/BricksSample.cs` |
 
 ## Persistence Entity Framework (`NMolecules.Persistence.EntityFramework`)
 

@@ -16,7 +16,7 @@ Coverage reference:
    `layered`, `cqrs`, `onion-classic`, `onion-simplified`, `hexagonal`, `microservices`, `event-storming`, `mvvm`.
 3. `03-events`  
    Domain event payload, publisher, handler flow, and the colocated event violations.
-4. `04-bricks`  
+4. `bricks`
    Generic custom-role and rule modeling with Bricks, plus the colocated Bricks violations.
 5. `05-entity-framework`  
    EF mapping metadata as a dedicated layer on top of DDD roles.

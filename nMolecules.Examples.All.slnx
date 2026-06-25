@@ -50,9 +50,9 @@
     <Project Path="samples/03-events/Samples.Block03.Events.csproj" />
     <Project Path="samples/03-events/Samples.Block03.Events.Violations.csproj" />
   </Folder>
-  <Folder Name="/samples/04-bricks/">
-    <Project Path="samples/04-bricks/Samples.Block04.Bricks.csproj" />
-    <Project Path="samples/04-bricks/Samples.Block04.Bricks.Violations.csproj" />
+  <Folder Name="/samples/bricks/">
+    <Project Path="samples/bricks/Samples.Block04.Bricks.csproj" />
+    <Project Path="samples/bricks/Samples.Block04.Bricks.Violations.csproj" />
   </Folder>
   <Folder Name="/samples/05-entity-framework/">
     <Project Path="samples/05-entity-framework/Samples.Block05.EntityFramework.csproj" />
