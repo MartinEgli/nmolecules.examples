@@ -1,4 +1,4 @@
-namespace Samples.Block04.Bricks
+namespace Samples.Bricks
 {
     /// <summary>
     /// Application service that orchestrates the "open contract" use case.

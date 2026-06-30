@@ -1,4 +1,4 @@
-namespace Samples.Block04.Bricks;
+namespace Samples.Bricks;
 
 [OnlyOneUseCase]
 public sealed class OnlyOneValidSample

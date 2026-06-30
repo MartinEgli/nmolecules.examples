@@ -1,6 +1,6 @@
 using NMolecules.Bricks;
 
-namespace Samples.Block04.Bricks
+namespace Samples.Bricks
 {
     /// <summary>
     /// Domain marker for billing components.

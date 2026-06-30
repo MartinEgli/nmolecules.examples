@@ -83,7 +83,7 @@ dotnet build .\nmolecules.examples\samples\02-architecture-styles\microservices\
 dotnet build .\nmolecules.examples\samples\02-architecture-styles\event-storming\Samples.Architecture.EventStorming.csproj -v minimal
 dotnet build .\nmolecules.examples\samples\02-architecture-styles\mvvm\Samples.Architecture.Mvvm.csproj -v minimal
 dotnet build .\nmolecules.examples\samples\03-events\Samples.Block03.Events.csproj -v minimal
-dotnet build .\nmolecules.examples\samples\bricks\Samples.Block04.Bricks.csproj -v minimal
+dotnet build .\nmolecules.examples\samples\bricks\Samples.Bricks.csproj -v minimal
 dotnet build .\nmolecules.examples\samples\05-entity-framework\Samples.Block05.EntityFramework.csproj -v minimal
 dotnet build .\nmolecules.examples\samples\06-analyzer-workbench\Samples.Block06.AnalyzerWorkbench.csproj -v minimal
 dotnet build .\nmolecules.examples\samples\07-ddd-from-pdfs\Samples.Block07.DddFromPdfs.csproj -v minimal

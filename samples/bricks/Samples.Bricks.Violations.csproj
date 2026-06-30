@@ -9,6 +9,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\..\nmolecules\src\nMolecules.Bricks\nMolecules.Bricks.csproj" />
+    <ProjectReference Include="..\..\..\nmolecules\src\nMolecules.Bricks.Extensions\nMolecules.Bricks.Extensions.csproj" />
+    <ProjectReference Include="..\..\..\nmolecules\src\nMolecules.Bricks.Ai\nMolecules.Bricks.Ai.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -52,7 +52,7 @@ Relevant violation entry points now live here:
 - Block 01: `Samples.Block01.DddCore.Violations.csproj` and `Samples.Block01.DddCore.*.csproj`
 - Block 02: style-specific `Samples.Architecture.*.Violations.csproj`
 - Block 03: `Samples.Block03.Events.Violations.csproj`
-- Bricks: `Samples.Block04.Bricks.Violations.csproj`
+- Bricks: `Samples.Bricks.Violations.csproj`
 
 ## Exercises
 

@@ -1,4 +1,4 @@
-namespace Samples.Block04.Bricks
+namespace Samples.Bricks
 {
     /// <summary>
     /// Kept as a small index file so the sample folder still has a single visible

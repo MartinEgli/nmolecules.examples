@@ -1,6 +1,6 @@
 using NMolecules.Bricks;
 
-namespace Samples.Block04.Bricks;
+namespace Samples.Bricks;
 
 // Range and negation are sample-only patterns for now. The current Bricks
 // analyzer enforces the exact-one, exact-count, all-of, and XOR contracts that

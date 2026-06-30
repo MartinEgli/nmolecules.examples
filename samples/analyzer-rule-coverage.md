@@ -1,6 +1,6 @@
 # Analyzer Rule Coverage Matrix
 
-Status baseline: March 7, 2026
+Status baseline: June 29, 2026
 
 This matrix maps every current Roslyn analyzer rule id to at least one intentional violation sample in the owning sample blocks.
 Intentional violations now live in Blocks `01` to `04`, while Block `06` remains the green analyzer comparison baseline.
@@ -24,17 +24,17 @@ Intentional violations now live in Blocks `01` to `04`, while Block `06` remains
 | `XMoleculesBoundedContext0001`, `XMoleculesBoundedContext0002` | `samples/01-ddd-core/violations/metadata/BadBoundedContextMissing.cs` via `Samples.Block01.DddCore.BoundedContextMissing.csproj` |
 | `XMoleculesBoundedContext0003`, `XMoleculesBoundedContext0007` | `samples/01-ddd-core/violations/metadata/BadBoundedContextConsistency.cs` via `Samples.Block01.DddCore.BoundedContextConsistency.csproj` |
 | `XMoleculesBoundedContext0004`, `XMoleculesBoundedContext0005` | `samples/01-ddd-core/violations/metadata/BadBoundedContextNamesAndOwnership.cs` via `Samples.Block01.DddCore.BoundedContextNamesAndOwnership.csproj` |
-| `XMoleculesBoundedContext0006`, `XMoleculesBoundedContext0008`, `XMoleculesBoundedContext0009` | `samples/01-ddd-core/violations/metadata/BadBoundedContextDependencies.cs` via `Samples.Block01.DddCore.BoundedContextDependencies.csproj` |
+| `XMoleculesBoundedContext0006`, `XMoleculesBoundedContext0008`, `XMoleculesBoundedContext0009`, `XMoleculesBoundedContext0010` | `samples/01-ddd-core/violations/metadata/BadBoundedContextDependencies.cs` via `Samples.Block01.DddCore.BoundedContextDependencies.csproj` |
 
 ## BricksAnalyzers
 
 | Rule ids | Sample |
 |---|---|
-| `XMoleculesBricks0001`, `XMoleculesBricks0002` | `samples/bricks/violations/BadBrickRules.cs` via `Samples.Block04.Bricks.Violations.csproj` |
-| `XMoleculesBricks0003` | `samples/bricks/member-contracts/use-cases/OnlyOneUseCase.cs` via `Samples.Block04.Bricks.Violations.csproj` |
-| `XMoleculesBricks0004` | `samples/bricks/member-contracts/use-cases/AndAPlusBUseCase.cs` via `Samples.Block04.Bricks.Violations.csproj` |
-| `XMoleculesBricks0005` | `samples/bricks/member-contracts/use-cases/ExactlyTwoUseCase.cs` via `Samples.Block04.Bricks.Violations.csproj` |
-| `XMoleculesBricks0006` | `samples/bricks/member-contracts/use-cases/XorUseCase.cs` via `Samples.Block04.Bricks.Violations.csproj` |
+| `XMoleculesBricks0001`, `XMoleculesBricks0002` | `samples/bricks/violations/BadBrickRules.cs` via `Samples.Bricks.Violations.csproj` |
+| `XMoleculesBricks0003` | `samples/bricks/member-contracts/use-cases/OnlyOneUseCase.cs` via `Samples.Bricks.Violations.csproj` |
+| `XMoleculesBricks0004` | `samples/bricks/member-contracts/use-cases/AndAPlusBUseCase.cs` via `Samples.Bricks.Violations.csproj` |
+| `XMoleculesBricks0005` | `samples/bricks/member-contracts/use-cases/ExactlyTwoUseCase.cs` via `Samples.Bricks.Violations.csproj` |
+| `XMoleculesBricks0006` | `samples/bricks/member-contracts/use-cases/XorUseCase.cs` via `Samples.Bricks.Violations.csproj` |
 
 ## CqrsAnalyzers
 

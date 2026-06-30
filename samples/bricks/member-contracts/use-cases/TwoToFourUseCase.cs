@@ -1,4 +1,4 @@
-namespace Samples.Block04.Bricks;
+namespace Samples.Bricks;
 
 [TwoToFourUseCase]
 public sealed class TwoToFourValidTwoSample

@@ -1,4 +1,4 @@
-namespace Samples.Block04.Bricks
+namespace Samples.Bricks
 {
     /// <summary>
     /// Domain policy whose type name intentionally contains "Contract" so it can

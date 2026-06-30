@@ -32,7 +32,7 @@
     <Project Path="samples/03-events/Samples.Block03.Events.csproj" />
   </Folder>
   <Folder Name="/samples/bricks/">
-    <Project Path="samples/bricks/Samples.Block04.Bricks.csproj" />
+    <Project Path="samples/bricks/Samples.Bricks.csproj" />
   </Folder>
   <Folder Name="/samples/05-entity-framework/">
     <Project Path="samples/05-entity-framework/Samples.Block05.EntityFramework.csproj" />

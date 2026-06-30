@@ -1,4 +1,4 @@
-namespace Samples.Block04.Bricks
+namespace Samples.Bricks
 {
     /// <summary>
     /// Domain policy containing a business decision for contract creation.

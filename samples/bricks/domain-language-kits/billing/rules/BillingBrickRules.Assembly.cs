@@ -1,5 +1,5 @@
 using NMolecules.Bricks;
-using Samples.Block04.Bricks;
+using Samples.Bricks;
 
 // Assembly-level brick rule:
 // Types tagged as Billing.Domain must not depend on types tagged as Billing.Infrastructure.

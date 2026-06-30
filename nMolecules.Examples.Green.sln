@@ -55,7 +55,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "nMolecules.Events", "..\nmo
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "bricks", "bricks", "{DEF2F7B7-444B-21C9-19C8-EF8B9D4FE417}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Samples.Block04.Bricks", "samples\bricks\Samples.Block04.Bricks.csproj", "{CE899410-2179-4945-8F7B-1A526417D6B9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Samples.Bricks", "samples\bricks\Samples.Bricks.csproj", "{CE899410-2179-4945-8F7B-1A526417D6B9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "nMolecules.Bricks", "..\nmolecules\src\nMolecules.Bricks\nMolecules.Bricks.csproj", "{7324632B-AFB2-4ACA-A606-B761AA37DF40}"
 EndProject

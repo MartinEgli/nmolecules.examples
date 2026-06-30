@@ -1,4 +1,4 @@
-namespace Samples.Block04.Bricks;
+namespace Samples.Bricks;
 
 [XorUseCase]
 public sealed class XorLeftValidSample

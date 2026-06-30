@@ -1,6 +1,6 @@
 using NMolecules.Bricks;
 
-namespace Samples.Block04.Bricks
+namespace Samples.Bricks
 {
     /// <summary>
     /// Central catalog of role identifiers used by the billing brick model.
