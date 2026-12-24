@@ -10,4 +10,8 @@
     <ProjectReference Include="..\..\..\nmolecules\src\nMolecules.DDD\nMolecules.DDD.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="violations/**/*.cs" />
+  </ItemGroup>
+
 </Project>
