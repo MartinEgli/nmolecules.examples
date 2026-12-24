@@ -12,4 +12,8 @@
     <ProjectReference Include="..\..\..\nmolecules\src\nMolecules.Bricks.Ai\nMolecules.Bricks.Ai.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="violations/**/*.cs" />
+  </ItemGroup>
+
 </Project>
